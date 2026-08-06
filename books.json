@@ -1,0 +1,15 @@
+[
+  {"id": 1, "title": "The Silent Harbor", "author": "Maya Sen", "category": "Fiction", "year": 2018, "status": "active"},
+  {"id": 2, "title": "Paper Moons", "author": "Rohan Mehta", "category": "Fiction", "year": 2021, "status": "active"},
+  {"id": 3, "title": "The Last Monsoon", "author": "Anika Rao", "category": "Fiction", "year": 2016, "status": "active"},
+  {"id": 4, "title": "Practical Web Development", "author": "Elena Park", "category": "Technology", "year": 2024, "status": "active"},
+  {"id": 5, "title": "Systems That Scale", "author": "Noah Williams", "category": "Technology", "year": 2022, "status": "active"},
+  {"id": 6, "title": "The Debugging Mindset", "author": "Ishaan Gupta", "category": "Technology", "year": 2020, "status": "active"},
+  {"id": 7, "title": "Cities of the Indus", "author": "Leela Nair", "category": "History", "year": 2015, "status": "active"},
+  {"id": 8, "title": "A Short History of Trade", "author": "Omar Khan", "category": "History", "year": 2019, "status": "active"},
+  {"id": 9, "title": "Everyday Astronomy", "author": "Sofia Chen", "category": "Science", "year": 2023, "status": "active"},
+  {"id": 10, "title": "Forgotten Kingdoms", "author": "David Bose", "category": "History", "year": 2011, "status": "archived"},
+  {"id": 11, "title": "The Curious Cell", "author": "Priya Shah", "category": "Science", "year": 2014, "status": "archived"},
+  {"id": 12, "title": "Networks in Practice", "author": "Lucas Martin", "category": "Technology", "year": 2017, "status": "archived"}
+]
+

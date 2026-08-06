@@ -1,0 +1,17 @@
+{
+  "name": "book-browser-interview",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "dev": "vite --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  },
+  "stackblitz": {
+    "startCommand": "npm run start"
+  }
+}
+
